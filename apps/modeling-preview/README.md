@@ -1,3 +1,5 @@
-# LightWoodFrame modeling preview — v1.0.1 DEV
+# LightWoodFrame modeling preview — v1.0.2 DEV
 
 Install Node.js 22.12+; in this folder run npm install, npm test, npm run build and npm run dev. Open the local Vite URL. React and That Open Components/Three.js provide the viewport. Independent geometry follows the Timberframe Studio primitive/member pattern; no upstream source has been copied. This reversible spike is NOT a second production model or completion of F001/F003. Rectangular one/two-story stud framing, double top plates, intermediate floor joists/rims, schematic gable rafters, select members, level visibility, fit and JSON export. No support verification, openings, actual load calculations, persistent edit identity, foundation or connections. Candidate dependency pins: npm installation, peer compatibility, lockfile, browser and commercial audit pending. See docs/ADR-002-MODELING.md.
+
+Smart editing is prototyped in the standalone `preview/index.html`; those workflows are not yet integrated into this React/That Open baseline.

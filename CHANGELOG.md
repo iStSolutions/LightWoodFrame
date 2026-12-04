@@ -1,4 +1,8 @@
 # Changelog
+## 1.0.2 DEV — 2026-12-04
+- Added standalone offline HTML interaction preview with parameter-driven opening framing, validation, edit/delete, undo/redo, 3D/plan, level filters, member inspection and JSON roundtrip.
+- Tested generated HTML in headless Chromium via Playwright; all listed interaction scenarios passed, no page errors. The browser policy blocked file:// navigation in the container; used set_content for testing. Not an engineering validation or That Open build.
+- Retained React/That Open baseline, synchronized version metadata. Production integration is gated by F001/F003.
 ## 1.0.1 DEV — 2026-12-04
 - Added compact React/That Open modeling workspace and independent Timberframe-inspired geometry generator; parameter editing, floor filtering, member inspection, JSON export.
 - Owner selected modeling direction; added ADR-002, licensing rules and register. Existing 21 feature specs retained; F001/F003 not completed.

@@ -1,5 +1,5 @@
-# Project status — v1.0.1 DEV
-- Current stage: Spec Kit baseline + reversible geometry/UI spike at apps/modeling-preview. Owner selected Timberframe Studio direction + That Open; ADR-002 records scope.
-- Active feature: specs/001-core-model/. F001 and F003 engineering implementation/validation NOT STARTED; no feature checkboxes advanced.
-- Actual geometry checks: 7 inline assertions passed, sample 289 members. Node test file added; npm install, build and browser verification not executed in this session. No engineering checks performed.
-- Next: verify runtime dependency resolution, lockfile, license audit, build and viewport; finish F001 then integrate via canonical adapter for F003. See docs/ADR-002-MODELING.md.
+# Project status — v1.0.2 DEV
+- Current stage: Spec Kit baseline + React/That Open geometry spike + standalone offline Canvas UI interaction prototype (preview/index.html).
+- F001 and F003 production engineering implementation/validation remain NOT STARTED; no feature checkboxes advanced.
+- Actual Chromium checks: initial 314 members and deterministic geometry, opening edit/add/delete, undo/redo, overlap rejection, view switching, building dimension update, invalid story edit rejection, JSON save/open, panel visibility, mobile viewport, no page errors. Executed via Playwright set_content after file navigation was blocked by browser policy. No native file navigation or That Open npm build verified.
+- Next: finish F001 canonical model; move parametric opening behavior into F003 model adapter and port UI to shared React/That Open viewport. Verify dependency resolution, lockfile, licenses and browser build. All preview output remains NOT CHECKED.

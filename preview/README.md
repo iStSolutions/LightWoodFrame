@@ -1,0 +1,14 @@
+# LightWoodFrame v1.0.2 DEV — offline interaction prototype
+
+Open index.html in a modern browser (Chrome/Edge), or serve this directory from any static HTTP server. No CDN, installation, API or network needed. The app stores working state in memory; use Save JSON / Open for persistence.
+
+This is a standalone browser Canvas interaction test, not the production That Open/Three.js viewport. The earlier React/That Open spike is retained at apps/modeling-preview. Use this prototype to verify workflows before porting through the canonical F001 model and F003 adapters.
+
+- One/two-story rectangular buildings, dimensions in feet and inches, geometry stored in metres.
+- Parametric windows/doors: wall, floor, offset, width, height, sill; regenerate illustrative king/jack/cripple studs, header, sill and split bottom plates at door openings.
+- Reject overlaps, insufficient geometric clearance, invalid sizes and upper-level openings when reducing story count.
+- 3D orthographic orbit/pan/zoom, plan view, level filter, individual member selection, panel toggles, undo/redo, JSON export/import.
+- All members remain NOT CHECKED. No actual load path, roof thrust, bearings, capacity, material verification, CAD kernel or construction-ready details. Nominal header and member sizes are visual placeholders. Geometry is regenerated as a whole, not incremental production identity.
+
+## Evidence
+Headless Chromium executed inline HTML using Playwright page.set_content (file navigation blocked by browser policy in the test container). Tested initial 314-member sample, deterministic generation, edit/add/delete opening, undo/redo, overlap rejection, plan/3D switch, geometry update, invalid story rejection, JSON roundtrip, panel toggle, and mobile viewport; no page errors. Native file navigation on a user's machine and production That Open build were not verified. See PROJECT_STATUS.md.

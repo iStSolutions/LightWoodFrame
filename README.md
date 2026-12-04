@@ -1,6 +1,6 @@
 # Light Wood-frame Construction — Spec Kit starter
 
-**Version:** 1.0.1 DEV / Constitution 1.1.0 · 2026-12-04  
+**Version:** 1.0.2 DEV / Constitution 1.1.0 · 2026-12-04  
 **Status:** geometry-only Web preview plus Spec Kit; no validated engineering implementation or capacity data yet.
 
 End-to-end structural design of US light wood-frame buildings: ADUs, houses, attached garages, decks and supported low-rise wood buildings. One parametric building model drives gravity, wind, seismic, analysis, member design, lateral system, connections, foundation, optimization, calculations, drawings and BOM. Engineering review remains mandatory.
@@ -30,3 +30,6 @@ A geometry-only preview is included; no production engineering engine, licensed 
 
 ## Modeling preview (DEV)
 See [apps/modeling-preview](apps/modeling-preview/README.md) and [ADR-002](docs/ADR-002-MODELING.md). Version convention: v1.0.1, v1.0.2, …; bump the final integer for every dev update. Preview is NOT FOR CONSTRUCTION.
+
+## Standalone HTML interaction test
+Open [preview/index.html](preview/index.html) locally (no npm/CDN required). The v1.0.2 offline preview tests smart opening edits, plan/3D, undo/redo, and JSON. Its Canvas renderer is a temporary interaction adapter; the production direction is still That Open/Three.js. No engineering calculation is approved.

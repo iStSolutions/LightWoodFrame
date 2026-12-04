@@ -10,3 +10,6 @@ At handoff, report changes, actual commands and results, requirements satisfied,
 
 ## Owner update — v1.0.1
 Read docs/ADR-002-MODELING.md; Timberframe Studio reference + That Open direction selected. Inspect apps/modeling-preview, verify package installation/build/browser and compliance, then integrate only after F001 canonical contracts. Keep the simple modern workspace and increment the final number of 1.0.# for each DEV update. Do not mark preview geometry as engineered.
+
+## Owner update — v1.0.2
+Use preview/index.html as the tested interaction reference (offline Canvas, not production renderer). Preserve the minimal workspace and port smart opening edits, geometric validation and reversible transactions to the canonical model/That Open adapter after F001/F003 gates. Do not duplicate production engineering models. See preview/README.md and PROJECT_STATUS.md for actual test evidence.

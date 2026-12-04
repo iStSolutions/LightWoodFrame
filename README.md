@@ -1,7 +1,7 @@
 # Light Wood-frame Construction — Spec Kit starter
 
-**Version:** 0.1.0-spec / Constitution 1.1.0 · 2026-12-04  
-**Status:** authored planning baseline; no engineering implementation or validated capacity data yet.
+**Version:** 1.0.1 DEV / Constitution 1.1.0 · 2026-12-04  
+**Status:** geometry-only Web preview plus Spec Kit; no validated engineering implementation or capacity data yet.
 
 End-to-end structural design of US light wood-frame buildings: ADUs, houses, attached garages, decks and supported low-rise wood buildings. One parametric building model drives gravity, wind, seismic, analysis, member design, lateral system, connections, foundation, optimization, calculations, drawings and BOM. Engineering review remains mandatory.
 
@@ -26,4 +26,7 @@ Initial target: one- and two-story, regular, platform-framed light wood building
 - `docs/`: roadmap, code basis, contracts, verification, references, review and release governance.
 - `scripts/`: feature selector, document validator. `.github/`: optional documentation CI and PR template.
 
-No source code for the engineering app, licensed design tables, or reference PDFs are included. All engineering requirements are proposed until accepted by the project owner and technical reviewer. This repository is a starter, not a certified design program.
+A geometry-only preview is included; no production engineering engine, licensed design tables, or reference PDFs are included. All engineering requirements are proposed until accepted by the project owner and technical reviewer. This repository is a starter, not a certified design program.
+
+## Modeling preview (DEV)
+See [apps/modeling-preview](apps/modeling-preview/README.md) and [ADR-002](docs/ADR-002-MODELING.md). Version convention: v1.0.1, v1.0.2, …; bump the final integer for every dev update. Preview is NOT FOR CONSTRUCTION.

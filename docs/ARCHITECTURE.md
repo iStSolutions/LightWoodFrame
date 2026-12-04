@@ -10,3 +10,6 @@ UI -> use cases -> domain/model -> loads/analysis/design -> results/validation -
 
 ## Quality and release
 CI: documentation check now; actual build/unit/integration/benchmark/regression workflows added in F001 and expanded per feature. CI cannot substitute for independent technical review. Store release manifest with commit, schema, solver and material-data versions, tests/evidence and limits. No credentials in repository. Keep customer/benchmark restricted files outside public Git history. Choose private repository initially.
+
+## Owner-selected modeling direction
+See ADR-002-MODELING.md. Timberframe Studio is the reference for framing organization; React/Three.js/That Open for shared editor. The preview DTO is temporary and never authoritative for engineering. WebView2 desktop host follows later.

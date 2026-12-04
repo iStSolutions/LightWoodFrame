@@ -25,3 +25,5 @@ Always read `00-core.md` and constitution for engineering tasks. Load `coding.md
 | `release.md` | Git, docs, CI |
 
 For a feature, its plan names the principal rule. Read adjacent rules when interfaces change. If instructions conflict, stop the affected work and record issue. Update rules only when justified by verified project behavior or approved requirements.
+
+- commercial-licensing.md: all dependency, asset, source and release changes.

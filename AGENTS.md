@@ -20,3 +20,6 @@ Inspect → define requirements and sources → plan → implement minimal coher
 
 ## First session
 Read `HANDOFF_TO_CLAUDE.md`. No feature is approved or implemented yet. Do not change checkboxes until evidence exists. Proposed C#/.NET shared core + web/desktop interfaces is not owner-approved; record the stack decision in ADR-001 before adding production code.
+
+## DEV version and modeling direction
+MUST increment final integer in VERSION (1.0.#) and synchronize app package/UI/changelog on every dev update. Read docs/ADR-002-MODELING.md and .ai/rules/commercial-licensing.md before geometry or dependency work. Preview code is reversible and must be replaced by F001 canonical model adapter before production.

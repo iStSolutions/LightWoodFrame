@@ -1,0 +1,3 @@
+# Commercial licensing and IP
+
+Scope: all source dependencies, assets, data and releases. MUST prefer permissive licenses (MIT/BSD/Apache-2.0). MUST document exact versions, provenance and redistribution obligations; MPL/CDDL/LGPL require architecture and compliance review. MUST NOT introduce incompatible GPL/AGPL, non-commercial or unlicensed source/data without explicit approval. Preserve notices and attribution, maintain lockfile, SBOM, LICENSE_REGISTER.md and THIRD_PARTY_NOTICES.md. Review transitive dependencies and rights to standards, product tables, models, fonts and icons. No commercial release before compliance approval.

@@ -1,4 +1,8 @@
 # Changelog
+## 1.0.3 DEV — 2026-12-04
+- Fixed standalone Canvas orbit elevation clamp to allow underside viewing and added Bottom preset.
+- Verified above/below orbit, pan, zoom, fit, plan switch and reset in headless Chromium via Playwright. No page errors. No production engineering validation.
+
 ## 1.0.2 DEV — 2026-12-04
 - Added standalone offline HTML interaction preview with parameter-driven opening framing, validation, edit/delete, undo/redo, 3D/plan, level filters, member inspection and JSON roundtrip.
 - Tested generated HTML in headless Chromium via Playwright; all listed interaction scenarios passed, no page errors. The browser policy blocked file:// navigation in the container; used set_content for testing. Not an engineering validation or That Open build.

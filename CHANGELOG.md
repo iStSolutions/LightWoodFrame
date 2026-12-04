@@ -1,4 +1,8 @@
 # Changelog
+## 1.0.5 DEV — 2026-12-04
+- Added independent walls, free plan conversion, wall draw/move/copy/trim/extend/offset/delete, endpoint grips, endpoint/grid snap, hosted openings and schema migration.
+- Browser checks passed for the principal CAD command sequence, opening placement/undo-redo, underside camera; no page errors. Free plan disables automatic floors and roof pending topology and engineering validation. Production That Open integration remains pending.
+
 ## 1.0.4 DEV — 2026-12-04
 - Added direct plan selection, wall-click door/window placement, drag opening move/resize and rectangular envelope dimension grips with configurable snap.
 - Geometry validation and undo/redo share the existing model transaction. Headless Chromium checks passed for move, resize, overlap rejection, width change, placement, level selection, undo/redo, bottom/reset; no page errors.

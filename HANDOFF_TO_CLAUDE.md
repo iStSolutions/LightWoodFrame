@@ -16,3 +16,6 @@ Use preview/index.html as the tested interaction reference (offline Canvas, not 
 
 ## v1.0.4 plan interaction reference
 Port the standalone plan editor's wall/opening hit-testing, longitudinal move, endpoint resizing, envelope grips, snap, invalid-drag preview and single-transaction undo/redo to the canonical model adapter. Preserve orbit underside behavior. Do not claim interior/arbitrary wall support or engineered headers. Add browser regression tests as documented in preview/README.md.
+
+## v1.0.5 free-plan handoff
+Port independent wall identity, host opening offsets, free-plan conversion, CAD command transactions, endpoint/grid snap and JSON migration from standalone preview through F001 canonical model and F003 geometry to the production That Open adapter. Validate topology, wall intersections, stable identities, load paths and arbitrary floor/roof boundaries before enabling automatic structural framing. Preserve v1.0.4 and v1.0.3 regressions. Do not treat preview as engineering approval.

@@ -13,3 +13,6 @@ Read docs/ADR-002-MODELING.md; Timberframe Studio reference + That Open directio
 
 ## Owner update — v1.0.2
 Use preview/index.html as the tested interaction reference (offline Canvas, not production renderer). Preserve the minimal workspace and port smart opening edits, geometric validation and reversible transactions to the canonical model/That Open adapter after F001/F003 gates. Do not duplicate production engineering models. See preview/README.md and PROJECT_STATUS.md for actual test evidence.
+
+## v1.0.4 plan interaction reference
+Port the standalone plan editor's wall/opening hit-testing, longitudinal move, endpoint resizing, envelope grips, snap, invalid-drag preview and single-transaction undo/redo to the canonical model adapter. Preserve orbit underside behavior. Do not claim interior/arbitrary wall support or engineered headers. Add browser regression tests as documented in preview/README.md.

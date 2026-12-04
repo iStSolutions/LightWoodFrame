@@ -1,4 +1,9 @@
 # Changelog
+## 1.0.4 DEV — 2026-12-04
+- Added direct plan selection, wall-click door/window placement, drag opening move/resize and rectangular envelope dimension grips with configurable snap.
+- Geometry validation and undo/redo share the existing model transaction. Headless Chromium checks passed for move, resize, overlap rejection, width change, placement, level selection, undo/redo, bottom/reset; no page errors.
+- Production That Open integration and engineering validation remain pending.
+
 ## 1.0.3 DEV — 2026-12-04
 - Fixed standalone Canvas orbit elevation clamp to allow underside viewing and added Bottom preset.
 - Verified above/below orbit, pan, zoom, fit, plan switch and reset in headless Chromium via Playwright. No page errors. No production engineering validation.

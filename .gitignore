@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+**/bin/
+**/obj/
+node_modules/
+__pycache__/
+*.user
+*.suo
+.vs/
+.claude/settings.local.json
+artifacts/
+reference/private/
+*.pfx
+*.pem
+*.key

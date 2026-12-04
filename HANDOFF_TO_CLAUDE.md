@@ -1,0 +1,9 @@
+# First assignment — paste into Claude Code
+
+Read AGENTS.md, CLAUDE.md, .specify/memory/constitution.md, docs/ROADMAP.md, docs/ENGINEERING-BASIS.md, docs/ARCHITECTURE.md, PROJECT_STATUS.md and specs/001-core-model/{spec.md,plan.md,tasks.md,data-model.md}. Load only relevant scoped AI rules. Inspect the current repository and preserve any existing work.
+
+Act as senior structural engineer and software architect. Start with feature 001 only. Verify the proposed stack and project constraints, produce ADR-001 with alternatives and consequences, review the specification and requirements checklist, and identify blockers. Do not treat the supplied planning documents as engineer-approved. If approval is unavailable, perform reversible scaffolding and synthetic analytical tests only; do not publish a construction design result.
+
+Once the feature and ADR are accepted, implement tasks in dependency order. Use the canonical building model and typed units, not benchmark-specific geometry. Add unit/integration tests and actual evidence alongside implementation. Assign independent-verifier to check numerical behavior from first principles. Run build/test and `python scripts/validate_specs.py`. Update task checkboxes only when verified, record evidence, status, known issues, source/decision logs and regression cases. Prepare a reviewable commit; do not push or merge without explicit user authorization.
+
+At handoff, report changes, actual commands and results, requirements satisfied, evidence paths, assumptions, blockers, review status and recommended next feature. Do not implement all 21 features in one session. If official Spec Kit is not initialized, follow docs/SPECKIT-SETUP.md only when network and installation permissions are available; otherwise use the documents directly.

@@ -1,0 +1,28 @@
+{
+  "id": "BM-001-seed",
+  "status": "synthetic-not-code-validation",
+  "checks": {
+    "ft_to_m": {
+      "input_ft": 12,
+      "expected_m": 3.6576
+    },
+    "simply_supported_beam": {
+      "w_lbf_per_ft": 100,
+      "span_ft": 12,
+      "expected_reaction_lbf": 600,
+      "expected_max_moment_lbf_ft": 1800
+    },
+    "rectangle_actual": {
+      "b_in": 1.5,
+      "d_in": 3.5,
+      "expected_area_in2": 5.25,
+      "expected_I_in4": 5.359375,
+      "expected_S_in3": 3.0625
+    },
+    "tributary": {
+      "surface_psf": 40,
+      "width_ft": 2,
+      "expected_line_plf": 80
+    }
+  }
+}
